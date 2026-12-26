@@ -11,7 +11,7 @@
 | 当前版本 | **`PoiesisSpace-261225-2.2`**（Windows 10 / 11 x64，测试预览版） |
 | 安装包直链 | [**PoiesisSpace-261225-2.2-x64-Setup.exe**](https://github.com/Answer1104/PoiesisSpace-Windows-Testing/releases/download/PoiesisSpace-261225-2.2/PoiesisSpace-261225-2.2-x64-Setup.exe) |
 | 所有历史版本 | [Releases 发布列表](https://github.com/Answer1104/PoiesisSpace-Windows-Testing/releases) |
-| 文件校验（SHA-256） | `83563fb7f3053b189ffda0d608d18180240eb7d35f0dec559be707eacc990ecb` |
+| 文件校验（SHA-256） | `781644718ea3a543aeb8dd7432653b5bc054aed2239f05aa9184dbf18ce10941` |
 
 > 说明：本仓库为**闭源测试版安装包分发页**，不存放任何源代码；安装包与校验文件均存放在右侧 **Releases** 中。
 
